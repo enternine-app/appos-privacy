@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kebijakan Privasi EnternineAppos, aplikasi kasir dengan ID paket com.enternine.appos.">
+  <title>Kebijakan Privasi — EnternineAppos</title>
+  <style>
+    :root { color-scheme: light; --ink:#17323b; --muted:#526873; --accent:#087f8c; --line:#d7e7e9; --paper:#fff; --bg:#f2f7f7; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:32px 16px; background:var(--bg); color:var(--ink); font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    main { max-width:900px; margin:0 auto; padding:clamp(24px,5vw,56px); background:var(--paper); border:1px solid var(--line); border-radius:18px; box-shadow:0 12px 36px #17323b10; }
+    h1,h2 { color:#075c68; line-height:1.3; }
+    h1 { margin:0 0 8px; font-size:clamp(28px,5vw,38px); }
+    h2 { margin:34px 0 10px; font-size:21px; }
+    p,li { color:var(--ink); }
+    .meta { margin:0 0 28px; color:var(--muted); }
+    a { color:#006d9c; overflow-wrap:anywhere; }
+    .notice { padding:16px 18px; border-left:4px solid var(--accent); background:#eef8f8; border-radius:8px; }
+    footer { margin-top:40px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+    @media (max-width:560px) { body { padding:0; } main { border:0; border-radius:0; min-height:100vh; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Kebijakan Privasi</h1>
+    <p class="meta"><strong>EnternineAppos</strong> · ID paket: <code>com.enternine.appos</code><br>Terakhir diperbarui: 17 Desember 2026</p>
+  </header>
+
+  <p>Kebijakan ini menjelaskan data yang diproses oleh EnternineAppos (“Aplikasi”), untuk apa data digunakan, dan pilihan yang tersedia bagi pengguna. Aplikasi dikembangkan oleh Enternine (“kami”). Aplikasi ditujukan untuk membantu pemilik usaha mencatat kegiatan kasir dan usaha.</p>
+
+  <h2>1. Data yang dimasukkan dan disimpan di perangkat</h2>
+  <p>Aplikasi menyediakan login internal. Informasi akun seperti ID pengguna, nama, peran, alamat, nomor telepon, dan data login dipakai untuk mengelola akses di dalam Aplikasi. Login ini terpisah dari akun Google yang dipakai Google Play untuk pembayaran.</p>
+  <p>Jika pengguna mengisinya, database lokal Aplikasi dapat berisi data usaha seperti produk, barcode, stok, harga, pemasok, pelanggan, nomor telepon, alamat, catatan, nomor identitas pelanggan (misalnya NIK), penjualan, pembayaran, retur, utang-piutang, pembelian, pengeluaran, kas, dan laporan. Aplikasi juga dapat menyimpan gambar atau logo yang dipilih pengguna.</p>
+  <p>Data tersebut disimpan di penyimpanan privat Aplikasi pada perangkat. Aplikasi tidak mengirim catatan usaha ke server Enternine untuk sinkronisasi rutin.</p>
+
+  <h2>2. Backup, pemulihan, ekspor, dan pencetakan</h2>
+  <ul>
+    <li>Pengguna dapat memilih folder penyimpanan, termasuk folder Google Drive melalui pemilih dokumen Android, untuk membuat atau memulihkan backup database. Backup dapat memuat seluruh data usaha yang tersimpan di Aplikasi. Jika backup otomatis diaktifkan, Aplikasi membuat backup ke folder yang dipilih saat pengguna keluar dari Aplikasi.</li>
+    <li>Pengguna dapat membuat laporan atau dokumen PDF. Jika pengguna memilih untuk menyimpan, membagikan, atau mengirimkannya melalui aplikasi lain, data di dalam dokumen diteruskan ke tujuan yang dipilih pengguna.</li>
+    <li>Untuk pencetakan, data yang diperlukan untuk struk atau laporan dikirim ke printer USB atau Bluetooth yang dipilih.</li>
+    <li>Jika pengguna memilih fitur yang membuka WhatsApp untuk menghubungi pelanggan, nomor telepon dan teks pesan yang disiapkan dapat diteruskan ke WhatsApp. Pengguna tetap mengendalikan apakah pesan dikirim.</li>
+  </ul>
+  <p>File backup yang tersimpan di Google Drive atau penyedia dokumen lain mengikuti pengaturan dan kebijakan penyedia tersebut. Pengguna dapat menghapus file backup melalui penyedia penyimpanannya.</p>
+
+  <h2>3. Langganan Google Play</h2>
+  <p>Pembayaran langganan diproses oleh Google Play. Kami tidak menerima nomor kartu atau kredensial akun Google pengguna melalui Aplikasi. Akun Google hanya digunakan oleh Google Play untuk pembayaran dan pengelolaan langganan, bukan sebagai login internal EnternineAppos.</p>
+  <p>Untuk memeriksa pembelian dan memulihkan akses langganan, Aplikasi dapat mengirim token pembelian Google Play, ID paket, ID produk langganan, dan ID akun internal Aplikasi ke layanan backend verifikasi kami melalui HTTPS. Backend menggunakan Google Play Developer API untuk memeriksa status serta masa berlaku langganan. Token dan ID tersebut tidak disimpan dalam database langganan milik kami oleh implementasi backend saat ini; hasil status dan masa berlaku disimpan secara lokal di perangkat untuk pemeriksaan akses luring sampai masa berlaku terverifikasi berakhir. Google Play dan penyedia hosting dapat memproses informasi teknis sesuai layanan dan kebijakan privasi mereka.</p>
+
+  <h2>4. Biometrik dan izin perangkat</h2>
+  <p>Jika pengguna mengaktifkan login biometrik, Android menampilkan dialog autentikasi sistem. Aplikasi tidak membaca atau menyimpan sidik jari, wajah, maupun templat biometrik; hasil autentikasi diberikan oleh Android. Izin Bluetooth dipakai untuk menghubungkan printer yang dipilih. Akses file diberikan melalui pemilih dokumen Android untuk backup, pemulihan, dan ekspor.</p>
+
+  <h2>5. Tujuan dan pembagian data</h2>
+  <p>Kami memproses informasi untuk menjalankan fitur Aplikasi, menjaga login internal, membuat dokumen, memulihkan backup, dan memverifikasi langganan. Kami tidak menjual data pengguna. Aplikasi versi ini tidak menyertakan SDK iklan atau analitik pihak ketiga.</p>
+  <p>Data hanya diteruskan sebagaimana diperlukan untuk fitur yang dipilih: kepada Google Play dan layanan backend untuk verifikasi langganan; kepada Google Drive atau penyedia penyimpanan yang dipilih untuk backup; serta kepada aplikasi berbagi, WhatsApp, atau printer yang dipilih pengguna. Android, Google Play, Google Drive, WhatsApp, dan penyedia hosting memproses data sesuai kebijakan mereka sendiri.</p>
+
+  <h2>6. Penyimpanan dan penghapusan</h2>
+  <p>Data usaha tetap berada di perangkat sampai pengguna menghapusnya melalui fitur Aplikasi, menghapus data Aplikasi dari pengaturan Android, atau menghapus Aplikasi. Akun internal dapat dikelola atau dihapus oleh Owner melalui fitur Kelola Akun. Saat akun kasir dihapus, profil login dan data biometrik terkait dihapus, tetapi nama kasir pada riwayat transaksi lama tetap tersimpan sebagai bagian catatan usaha sesuai perilaku Aplikasi saat ini. Pengguna yang tidak dapat masuk dapat memulai permintaan melalui <a href="delete-account/">halaman penghapusan akun</a>. Penghapusan Aplikasi tidak otomatis menghapus backup yang sudah dibuat di Drive atau penyimpanan lain; file itu perlu dihapus dari lokasi backup.</p>
+  <p>Android dapat mencadangkan data Aplikasi ke akun Google perangkat sesuai pengaturan backup perangkat dan layanan Android. Pengguna dapat meninjau atau menonaktifkan backup perangkat melalui pengaturan Android.</p>
+  <p>Riwayat pembelian dan pembayaran dikelola Google Play. Untuk pertanyaan atau permintaan terkait data yang diproses layanan Enternine, hubungi kami melalui alamat di bagian Kontak.</p>
+
+  <h2>7. Keamanan</h2>
+  <p>Kami menggunakan pembatasan akses Android pada penyimpanan privat Aplikasi dan HTTPS untuk verifikasi langganan. Pengguna bertanggung jawab menjaga keamanan perangkat, kredensial login internal, file backup, dan akses ke akun penyimpanan yang dipilih. Tidak ada metode penyimpanan atau pengiriman data yang dapat dijamin aman secara mutlak.</p>
+
+  <h2>8. Privasi anak</h2>
+  <p>EnternineAppos adalah aplikasi untuk operasional usaha dan tidak ditujukan kepada anak-anak.</p>
+
+  <h2>9. Perubahan kebijakan</h2>
+  <p>Kami dapat memperbarui kebijakan ini apabila fitur atau cara pemrosesan data berubah. Versi terbaru akan dipublikasikan di halaman ini beserta tanggal pembaruannya.</p>
+
+  <h2>10. Kontak</h2>
+  <p>Untuk pertanyaan atau permintaan terkait privasi, hubungi Enternine di <a href="mailto:enternineappos@gmail.com">enternineappos@gmail.com</a>.</p>
+
+  <footer>EnternineAppos · com.enternine.appos</footer>
+</main>
+</body>
+</html>
